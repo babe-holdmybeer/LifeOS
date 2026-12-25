@@ -6,6 +6,14 @@ The repository is called LifeOS. The app itself carries the name **Meridian**.
 
 **Stack:** Next.js 16 · React 19 · TypeScript · Supabase (Postgres, Auth, Storage) · Tailwind CSS · Gemini API · Recharts · Web Push
 
+![Today page with the daily score, health tiles and habit check-ins](docs/screenshots/today.png)
+
+| Analytics | Goals |
+|---|---|
+| ![Analytics page with score trend, averages and correlations](docs/screenshots/analytics.png) | ![Goals page with milestones and progress bars](docs/screenshots/goals.png) |
+
+*Screenshots show made-up sample data.*
+
 ## What it does
 
 | Area | Features |
